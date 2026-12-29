@@ -7,7 +7,7 @@
       name="description"
       content="The personal portfolio of Nikhil Sharma: projects, education, skills, and experience."
     />
-    <meta name="theme-color" content="#0B1020" />
+    <meta name="theme-color" content="#0B0B10" />
     <title>Nikhil Sharma — Student &amp; Creative Thinker</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,13 +18,13 @@
     <style>
       :root {
         color-scheme: dark;
-        --paper: #0B1020;
-        --ink: #F8FAFC;
-        --muted: #96A2B5;
-        --line: #26324A;
-        --green: #3B82F6;
-        --dark-green: #111A2D;
-        --white: #F8FAFC;
+        --paper: #0B0B10;
+        --ink: #F5F3FF;
+        --muted: #A1A1AA;
+        --line: #302C3D;
+        --green: #A78BFA;
+        --dark-green: #15151F;
+        --white: #F5F3FF;
         --sans: "Manrope", "Segoe UI", Arial, sans-serif;
       }
 
@@ -66,8 +66,8 @@
         position: sticky;
         z-index: 2;
         top: 0;
-        border-bottom: 1px solid rgb(248 250 252 / 8%);
-        background: rgb(11 16 32 / 94%);
+        border-bottom: 1px solid rgb(245 243 255 / 8%);
+        background: rgb(11 11 16 / 94%);
         backdrop-filter: blur(14px);
         color: var(--white);
       }
@@ -111,7 +111,7 @@
 
       .nav-links .nav-contact {
         padding: 10px 16px;
-        border: 1px solid rgb(248 250 252 / 28%);
+        border: 1px solid rgb(245 243 255 / 28%);
         border-radius: 999px;
         color: var(--white);
       }
@@ -126,8 +126,8 @@
         margin: 0;
         padding: 82px max(24px, calc((100% - 1100px) / 2)) 96px;
         background:
-          radial-gradient(ellipse at 78% 46%, rgb(59 130 246 / 14%), transparent 34%),
-          linear-gradient(125deg, #0B1020 0%, #10182A 100%);
+          radial-gradient(ellipse at 78% 46%, rgb(167 139 250 / 14%), transparent 34%),
+          linear-gradient(125deg, #0B0B10 0%, #11101A 100%);
         color: var(--white);
       }
 
@@ -177,7 +177,7 @@
       .hero-copy {
         max-width: 475px;
         margin-bottom: 30px;
-        color: #B3BDCD;
+        color: var(--muted);
         font-size: 17px;
       }
 
@@ -198,7 +198,7 @@
         border: 1px solid var(--green);
         border-radius: 999px;
         background: var(--green);
-        color: #0B1020;
+        color: #0B0B10;
         font-size: 13px;
         font-weight: 700;
         text-decoration: none;
@@ -207,17 +207,17 @@
 
       .button:hover {
         transform: translateY(-2px);
-        background: #5794F7;
+        background: #B9A5FC;
       }
 
       .button.secondary {
-        border-color: rgb(255 255 255 / 42%);
+        border-color: rgb(245 243 255 / 42%);
         background: transparent;
         color: var(--white);
       }
 
       .button.secondary:hover {
-        background: rgb(255 255 255 / 10%);
+        background: rgb(245 243 255 / 10%);
       }
 
       .hero-art {
@@ -233,9 +233,9 @@
         z-index: -1;
         width: min(430px, 92vw);
         aspect-ratio: 1;
-        border: 1px solid rgb(59 130 246 / 22%);
+        border: 1px solid rgb(167 139 250 / 22%);
         border-radius: 50%;
-        background: radial-gradient(circle, rgb(59 130 246 / 12%), transparent 68%);
+        background: radial-gradient(circle, rgb(167 139 250 / 12%), transparent 68%);
         content: "";
       }
 
@@ -245,16 +245,16 @@
         width: min(370px, 78vw);
         flex-direction: column;
         padding: 9px;
-        border: 1px solid rgb(248 250 252 / 16%);
+        border: 1px solid rgb(245 243 255 / 16%);
         border-radius: 210px 210px 24px 24px;
-        background: linear-gradient(155deg, #1B2943, #10182A 72%);
-        box-shadow: 0 30px 90px rgb(0 0 0 / 42%), 0 0 70px rgb(59 130 246 / 12%);
+        background: linear-gradient(155deg, #201B30, #15151F 72%);
+        box-shadow: 0 30px 90px rgb(0 0 0 / 42%), 0 0 70px rgb(167 139 250 / 12%);
       }
 
       .portrait-frame::before {
         position: absolute;
         z-index: -1;
-        border: 1px solid rgb(59 130 246 / 44%);
+        border: 1px solid rgb(167 139 250 / 44%);
         border-radius: 210px 210px 24px 24px;
         content: "";
         inset: 20px -18px -18px 18px;
@@ -291,11 +291,11 @@
         right: -18px;
         bottom: 40px;
         padding: 12px 16px;
-        border: 1px solid rgb(59 130 246 / 45%);
+        border: 1px solid rgb(167 139 250 / 45%);
         border-radius: 999px;
-        background: #17233A;
+        background: var(--dark-green);
         box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
-        color: #DCE9FF;
+        color: var(--ink);
         font-size: 12px;
         font-weight: 700;
       }
@@ -314,7 +314,7 @@
 
       .section-label {
         margin: 8px 0 0;
-        color: #60A5FA;
+        color: var(--green);
         font-size: 11px;
         font-weight: 750;
         letter-spacing: 0.15em;
@@ -343,7 +343,7 @@
         padding: 22px;
         border: 1px solid var(--line);
         border-radius: 14px;
-        background: #111A2D;
+        background: var(--dark-green);
       }
 
       .intro-aside span {
@@ -363,7 +363,7 @@
 
       .intro-text {
         max-width: 680px;
-        color: #B3BDCD;
+        color: var(--muted);
         font-size: clamp(16px, 1.2vw, 18px);
         line-height: 1.85;
         letter-spacing: 0.005em;
@@ -378,7 +378,7 @@
         padding: 20px 24px;
         border-left: 3px solid var(--green);
         border-radius: 0 12px 12px 0;
-        background: #111A2D;
+        background: var(--dark-green);
       }
 
       .about-project h3 {
@@ -408,12 +408,12 @@
       }
 
       #work {
-        background: #0D1425;
+        background: var(--paper);
       }
 
       #about,
       #education {
-        background: #0D1425;
+        background: var(--paper);
       }
 
       .project-card {
@@ -423,7 +423,7 @@
         overflow: hidden;
         border-radius: 14px;
         border: 1px solid var(--line);
-        background: #111A2D;
+        background: var(--dark-green);
         text-decoration: none;
         transition: transform 180ms ease, border-color 180ms ease;
       }
@@ -431,14 +431,14 @@
       .project-cover {
         display: block;
         width: 100%;
-        height: auto;
+        height: 220px;
         aspect-ratio: 16 / 9;
         object-fit: cover;
       }
 
       .audiobook-cover {
-        background: #050812;
-        object-fit: contain;
+        background: #0B0B10;
+        object-position: center top;
       }
 
       .project-card-body {
@@ -451,12 +451,12 @@
 
       .project-card:hover {
         transform: translateY(-4px);
-        border-color: #3B82F6;
+        border-color: var(--green);
       }
 
       .project-number {
         margin: 0 24px;
-        color: #60A5FA;
+        color: var(--green);
         font-size: 11px;
         font-weight: 750;
         letter-spacing: 0.12em;
@@ -544,14 +544,14 @@
         gap: 10px;
         border: 1px solid var(--line);
         border-radius: 14px;
-        background: #111A2D;
+        background: var(--dark-green);
         box-shadow: 0 8px 20px rgb(0 0 0 / 18%);
         transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
       }
 
       .skill-icon:hover {
         transform: translateY(-4px);
-        border-color: #3B82F6;
+        border-color: var(--green);
         box-shadow: 0 12px 26px rgb(0 0 0 / 32%);
       }
 
@@ -581,7 +581,7 @@
       .skill-icon[aria-label="Communication"] svg,
       .skill-icon[aria-label="Teamwork"] svg,
       .skill-icon[aria-label="Problem-solving"] svg {
-        color: #60A5FA;
+        color: var(--green);
       }
 
       .contact-section {
@@ -612,18 +612,18 @@
       .contact-layout p {
         max-width: 440px;
         margin: 16px 0 0;
-        color: #B3BDCD;
+        color: var(--muted);
       }
 
       .contact-layout .button {
         flex: 0 0 auto;
         border-color: var(--green);
         background: var(--green);
-        color: #0B1020;
+        color: #0B0B10;
       }
 
       .contact-layout .button:hover {
-        background: #5794F7;
+        background: #B9A5FC;
       }
 
       .contact-actions {
@@ -634,7 +634,7 @@
       }
 
       .contact-actions .button.secondary {
-        border-color: rgb(255 255 255 / 42%);
+        border-color: rgb(245 243 255 / 42%);
       }
 
       footer {
@@ -794,7 +794,7 @@
     <main>
       <section class="hero wrap" id="home" aria-labelledby="hero-title">
         <div>
-          <p class="eyebrow">Student · Aspiring professional · Lifelong learner</p>
+          <p class="eyebrow">Student · Web Devloper · Designer</p>
           <h1 id="hero-title">Curious mind.<br />Making <em>things</em>.</h1>
           <p class="hero-copy">
             Hi, I’m <strong>Nikhil Sharma</strong> — an MCA student interested
@@ -846,6 +846,8 @@
                   A responsive audiobook website where users can explore
                   audiobooks, listen to audio content, and discover their
                   favorite books through a modern, user-friendly interface.
+                <a href="https://nikhil322-hub.github.io/voice-of-books/">voice of book</a>
+
                 </p>
               </article>
               <p>
@@ -865,14 +867,14 @@
             <h2 id="work-title">A few things I’ve been working on.</h2>
           </div>
           <div class="project-grid">
-            <a class="project-card" href="#contact">
+            <a class="project-card" href="https://nikhil322-hub.github.io/voice-of-books/" target="_blank" rel="noopener noreferrer">
               <span class="project-number">PROJECT 01</span>
               <img
                 class="project-cover audiobook-cover"
                 src="audiobook1.jpeg"
                 alt="Screenshot of the Voice of Books audiobook app interface and library"
-                width="1000"
-                height="667"
+                width="1024"
+                height="1536"
                 loading="lazy"
               />
               <div class="project-card-body">
@@ -885,7 +887,12 @@
                 <div class="project-type">Web design · Audiobooks</div>
               </div>
             </a>
-            <a class="project-card" href="#contact">
+            <a
+              class="project-card"
+              href="https://nikhil322-hub.github.io/restaurant-website/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <span class="project-number">PROJECT 02</span>
               <img
                 class="project-cover"
